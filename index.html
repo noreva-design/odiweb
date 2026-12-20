@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODI Odontología Integral | Muelas del juicio y urgencias dentales en Durango</title>
+<meta name="description" content="Cirugía de muelas del juicio, extracciones y urgencias dentales en Las Fuentes, Durango. Abierto las 24 horas. Llama al 618 170 5082.">
+<meta name="theme-color" content="#14211F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ODI Odontología Integral | Muelas del juicio y urgencias">
+<meta property="og:description" content="Cirugía de muelas del juicio, extracciones y urgencias dentales en Las Fuentes, Durango. 5.0 en Google.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#14211F;--tinta2:#4A5F5B;--papel:#F3F8F7;--blanco:#FBFDFC;
+  --menta:#A8DCD7;--menta2:#DCEFEC;--agua:#1F7A72;--agua2:#185F59;--rojo:#C43D33;
+  --fd:'Unbounded',system-ui,sans-serif;--fb:'Albert Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.23,1,.32,1);--r:26px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 18px/1.6 var(--fb);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+::selection{background:var(--menta);color:var(--tinta)}
+:focus-visible{outline:3px solid var(--agua);outline-offset:3px;border-radius:10px}
+h1,h2,h3{font-family:var(--fd);font-weight:500;letter-spacing:-.03em;line-height:1.04;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,62px)}
+h3{font-size:22px;letter-spacing:-.015em;line-height:1.2}
+p{margin:0}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.sec{padding:clamp(80px,11vw,150px) 0}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--tinta2);max-width:56ch}
+.muted{color:var(--tinta2)}
+svg.i{width:22px;height:22px;flex:none}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;border:0;font:700 16.5px/1 var(--fb);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform 160ms var(--ease),background-color .25s,color .25s,box-shadow .25s}
+.btn:active{transform:scale(.97)}
+.btn-tinta{background:var(--tinta);color:var(--blanco);box-shadow:0 14px 30px -16px rgba(20,33,31,.8)}
+.btn-menta{background:var(--menta);color:var(--tinta)}
+.btn-linea{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px rgba(20,33,31,.28)}
+@media (hover:hover) and (pointer:fine){.btn-tinta:hover{background:var(--agua2)}.btn-menta:hover{background:#bfe6e2}.btn-linea:hover{box-shadow:inset 0 0 0 1.5px var(--tinta)}}
+
+/* navegación */
+.nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);width:min(1200px,100% - 28px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 10px 10px 18px;border-radius:999px;transition:background-color .35s,box-shadow .35s}
+.nav.solid{background:rgba(251,253,252,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(20,33,31,.45)}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.mark{display:block;width:34px;height:30px;background:var(--tinta);-webkit-mask:url(assets/marca.png) center/contain no-repeat;mask:url(assets/marca.png) center/contain no-repeat;flex:none}
+.brand b{font:600 17px/1 var(--fd);letter-spacing:.08em}
+.brand small{display:block;font:500 10px/1 var(--fb);letter-spacing:.24em;text-transform:uppercase;margin-top:5px;color:var(--tinta2)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{font-weight:500;font-size:15.5px;text-decoration:none;color:var(--tinta2);transition:color .2s}
+.nav ul a:hover{color:var(--tinta)}
+.nav .btn{min-height:46px;padding:0 20px;font-size:15px}
+@media (max-width:940px){.nav ul{display:none}}
+@media (max-width:420px){.brand small{display:none}.brand b{font-size:15px}.nav .btn{padding:0 16px;font-size:14px}}
+
+/* portada */
+.hero{position:relative;height:270vh;background:var(--menta2)}
+.hero-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:1fr minmax(340px,1.35fr) 1fr;grid-template-rows:1fr auto;align-items:center;gap:0 clamp(16px,2.5vw,40px);padding:110px clamp(24px,4vw,64px) 40px}
+.hero-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 52%,rgba(251,253,252,.9),rgba(251,253,252,0) 70%);pointer-events:none}
+.h-left,.h-right{position:relative;z-index:2}
+.h-left{align-self:start;margin-top:4vh}
+.h-right{align-self:end;margin-bottom:6vh}
+.hero h1{font-size:clamp(34px,3.9vw,64px)}
+.hero h1 em{font-style:normal;color:var(--agua)}
+.status{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:9px 15px 9px 12px;border-radius:999px;background:var(--blanco);font:600 14px/1 var(--fb);box-shadow:0 8px 20px -14px rgba(20,33,31,.5)}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--agua);box-shadow:0 0 0 0 rgba(31,122,114,.5);animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(31,122,114,0)}100%{box-shadow:0 0 0 0 rgba(31,122,114,0)}}
+.h-right .lead{margin-bottom:26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15.5px;color:var(--tinta2)}
+.proof b{color:var(--tinta)}
+.stars{display:flex;gap:2px;color:var(--agua)}
+.stars svg{width:16px;height:16px}
+.jaw-box{position:relative;z-index:1;grid-row:1/3;grid-column:2;align-self:center;height:min(80vh,720px)}
+#jaw{width:100%;height:100%;overflow:visible}
+#jaw .ln{fill:none;stroke:var(--tinta);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+#jaw .fill{opacity:var(--fill,0);transition:none}
+#jaw .bone{fill:var(--blanco)}
+#jaw .gum{fill:var(--menta)}
+#jaw .tooth{fill:var(--blanco)}
+#jaw .hatch{stroke:var(--menta);stroke-width:2;fill:none;opacity:calc(var(--fill,0) * .9)}
+#wis{transform-box:view-box}
+#socket{fill:var(--menta2);stroke:var(--tinta);stroke-width:2.5;stroke-dasharray:6 7;transform-box:fill-box;transform-origin:center}
+#ok circle{fill:var(--agua)}
+#ok path{fill:none;stroke:var(--blanco);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:11px 16px 11px 11px;border-radius:18px;background:var(--blanco);box-shadow:0 18px 40px -22px rgba(20,33,31,.6);font:600 14px/1.25 var(--fb);white-space:nowrap;opacity:0;transform:translateY(10px) scale(.96);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.chip.on{opacity:1;transform:none}
+.chip small{display:block;font-weight:500;color:var(--tinta2);font-size:12.5px}
+.chip i{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--menta2);color:var(--agua)}
+.chip i svg{width:18px;height:18px}
+.c1{top:8%;right:-4%}
+.c2{bottom:10%;left:-6%}
+.hint{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);font:600 12px/1 var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2);transition:opacity .4s}
+.hint i{display:block;width:2px;height:30px;margin:9px auto 0;background:linear-gradient(var(--tinta2),transparent);border-radius:2px;animation:drop 2s var(--ease) infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:1100px){.hero-stage{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto}.h-left{grid-column:1/3;grid-row:1;margin-top:0}.jaw-box{grid-column:2;grid-row:2/4;height:min(58vh,520px)}.h-right{grid-column:1;grid-row:2/4;align-self:center;margin:0}}
+@media (max-width:720px),(orientation:portrait) and (max-width:1024px),(orientation:portrait) and (pointer:coarse),(orientation:landscape) and (pointer:coarse) and (max-height:560px),(prefers-reduced-motion:reduce){
+  .hero{height:auto}
+  .hero-stage{position:relative;height:auto;min-height:0;display:flex;flex-direction:column;align-items:stretch;padding:110px 22px 64px;gap:26px}
+  .h-left,.h-right{margin:0}
+  .jaw-box{height:auto;aspect-ratio:600/520;width:min(100%,460px);margin-inline:auto;order:2}
+  .h-right{order:3}
+  .hint{display:none}
+  .c1{top:4%;left:0;right:auto}.c2{bottom:0;left:auto;right:0}
+}
+
+/* urgencias */
+.urg{background:var(--tinta);color:var(--blanco)}
+.urg-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,90px);align-items:start}
+.urg h2 em{font-style:normal;color:var(--menta)}
+.urg .lead{color:#B9CCC8;margin:22px 0 34px}
+.cases{list-style:none;margin:0;padding:0;border-top:1px solid rgba(220,239,236,.16)}
+.cases li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid rgba(220,239,236,.16);font:500 clamp(19px,1.9vw,24px)/1.3 var(--fd);letter-spacing:-.01em}
+.cases li span{font:500 14.5px/1.4 var(--fb);letter-spacing:0;color:#9DB5B1;text-align:right}
+.urg-card{position:sticky;top:110px;border-radius:var(--r);background:var(--agua);padding:clamp(28px,3.5vw,44px);display:flex;flex-direction:column;gap:18px}
+.urg-card .big{font:500 clamp(28px,3vw,40px)/1.1 var(--fd);letter-spacing:-.03em}
+.urg-card p{color:#D6EEEA}
+.urg-card .btn-menta{width:100%}
+.urg-card .tel{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(251,253,252,.45);font-weight:700;text-decoration:none;transition:box-shadow .25s,transform 160ms var(--ease)}
+.urg-card .tel:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.urg-card .tel:hover{box-shadow:inset 0 0 0 1.5px var(--blanco)}}
+.urg-card .note{font-size:14.5px;color:#BFE3DE}
+@media (max-width:900px){.urg-grid{grid-template-columns:1fr}.urg-card{position:static}}
+
+/* cirugía */
+.cir-head{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:end;margin-bottom:clamp(44px,6vw,80px)}
+.cir-head h2 em{font-style:normal;color:var(--agua)}
+.track{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,36px)}
+.track svg.line{position:absolute;left:0;right:0;top:27px;width:100%;height:4px;overflow:visible}
+.track svg.line path{fill:none;stroke:var(--agua);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease) .2s}
+.in .track svg.line path{stroke-dashoffset:0}
+.step{position:relative}
+.step b{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--tinta);color:var(--menta);margin-bottom:22px;box-shadow:0 0 0 8px var(--papel)}
+.step b svg{width:24px;height:24px}
+.step h3{margin-bottom:10px}
+.step blockquote{margin:16px 0 0;padding:16px 18px;border-radius:16px;background:var(--menta2);font-size:15.5px;line-height:1.5}
+.step blockquote cite{display:block;margin-top:8px;font-style:normal;font-size:13.5px;font-weight:600;color:var(--agua2)}
+@media (max-width:860px){.cir-head{grid-template-columns:1fr}.track{grid-template-columns:1fr}.track svg.line{display:none}}
+
+/* tratamientos */
+.trat{background:var(--blanco)}
+.trat-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,90px);align-items:start}
+.trat-grid .lead{margin-top:20px}
+.trat-grid .side{position:sticky;top:120px}
+.tlist{list-style:none;margin:0;padding:0}
+.tlist li{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;padding:26px 0;border-top:1px solid rgba(20,33,31,.12)}
+.tlist li:last-child{border-bottom:1px solid rgba(20,33,31,.12)}
+.tlist .ic{grid-row:1/3;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--menta2);color:var(--agua2)}
+.tlist .ic svg{width:24px;height:24px}
+.tlist p{color:var(--tinta2);font-size:16.5px}
+@media (max-width:860px){.trat-grid{grid-template-columns:1fr}.trat-grid .side{position:static}}
+
+/* equipo */
+.eq{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,5vw,70px);align-items:center}
+.eq figure{margin:0;border-radius:var(--r);overflow:hidden;background:var(--menta2);clip-path:inset(0 0 0 0 round var(--r));transition:clip-path 1.2s var(--ease)}
+.eq figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.eq:not(.in) figure{clip-path:inset(10% 6% 10% 6% round var(--r))}
+.eq h2{margin-bottom:22px}
+.eq .quote{margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,33,31,.14);font:400 clamp(20px,1.9vw,25px)/1.35 var(--fd);letter-spacing:-.02em}
+.eq .quote cite{display:block;margin-top:12px;font:500 14.5px/1.4 var(--fb);letter-spacing:0;font-style:normal;color:var(--tinta2)}
+@media (max-width:900px){.eq{grid-template-columns:1fr}}
+
+/* opiniones */
+.op{background:var(--menta2)}
+.op-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(30px,5vw,80px);align-items:start}
+.score{font:500 clamp(96px,12vw,170px)/.9 var(--fd);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.op .stars{margin:16px 0 12px}
+.op .stars svg{width:22px;height:22px}
+.op-grid .gl{display:inline-flex;margin-top:22px;font-weight:700}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{border-radius:22px;background:var(--blanco);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.q p{font:400 19px/1.4 var(--fd);letter-spacing:-.015em}
+.q cite{font-style:normal;font-size:14px;font-weight:600;color:var(--tinta2)}
+.q.wide{grid-column:1/-1;background:var(--tinta);color:var(--blanco)}
+.q.wide p{font-size:clamp(21px,2.2vw,27px)}
+.q.wide cite{color:var(--menta)}
+@media (max-width:900px){.op-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.quotes{grid-template-columns:1fr}}
+
+/* preguntas */
+.faq{max-width:820px;margin:44px auto 0}
+.faq details{border-bottom:1px solid rgba(20,33,31,.14)}
+.faq details:first-child{border-top:1px solid rgba(20,33,31,.14)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font:500 clamp(18px,1.7vw,21px)/1.35 var(--fd);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--menta2);transition:transform .3s var(--ease),background-color .3s}
+.faq summary i svg{width:16px;height:16px}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--menta)}
+.faq details p{padding:0 0 24px;color:var(--tinta2);max-width:64ch}
+.center{text-align:center}
+
+/* contacto */
+.ct{background:var(--tinta);color:var(--blanco)}
+.ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:start}
+.ct h2 em{font-style:normal;color:var(--menta)}
+.ct .lead{color:#B9CCC8;margin-top:22px}
+.direct{display:grid;gap:12px;margin-top:34px}
+.direct a{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:20px;background:rgba(220,239,236,.07);text-decoration:none;transition:background-color .25s,transform 160ms var(--ease)}
+.direct a:active{transform:scale(.98)}
+@media (hover:hover) and (pointer:fine){.direct a:hover{background:rgba(220,239,236,.13)}}
+.direct svg{width:24px;height:24px;color:var(--menta);flex:none}
+.direct b{display:block;font-size:17px}
+.direct small{color:#9DB5B1;font-size:14.5px}
+.callcard{border-radius:var(--r);background:var(--papel);color:var(--tinta);padding:clamp(24px,3.4vw,40px);display:grid;gap:14px}
+.cc-k{font-weight:700;font-size:14.5px;color:var(--tinta2)}
+.cc-num{font:700 clamp(38px,5vw,60px)/1 var(--fd);letter-spacing:-.02em}
+.cc-t{color:var(--tinta2);font-size:16px}
+.callcard .btn{width:100%;background:var(--agua);color:var(--blanco);margin-top:8px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:14.5px}
+.field input,.field select,.field textarea{width:100%;min-height:54px;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(20,33,31,.16);background:var(--blanco);color:var(--tinta);font:400 17px/1.4 var(--fb);transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2314211F' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:42px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--agua);box-shadow:0 0 0 4px rgba(31,122,114,.18)}
+.field.bad input,.field.bad select{border-color:var(--rojo)}
+.err{min-height:0;font-size:13.5px;font-weight:600;color:var(--rojo)}
+.err:empty{display:none}
+form .btn{grid-column:1/-1;width:100%;background:var(--agua);color:var(--blanco)}
+@media (hover:hover) and (pointer:fine){form .btn:hover{background:var(--agua2)}}
+form .fine{grid-column:1/-1;text-align:center;font-size:14px;color:var(--tinta2)}
+@media (max-width:900px){.ct-grid{grid-template-columns:1fr}}
+@media (max-width:560px){form{grid-template-columns:1fr}}
+
+/* ubicación */
+.ub{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.ub .addr{margin:22px 0 28px;font-size:19px}
+.facts{display:grid;gap:0;margin-bottom:28px}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid rgba(20,33,31,.12)}
+.facts div:last-child{border-bottom:1px solid rgba(20,33,31,.12)}
+.facts span{color:var(--tinta2)}
+.facts b{text-align:right}
+.ub-media{display:grid;gap:16px}
+.ub-media img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%}
+.map{border-radius:var(--r);overflow:hidden;background:var(--menta2);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:900px){.ub{grid-template-columns:1fr}}
+
+/* pie */
+footer{background:var(--tinta);color:#B9CCC8;padding:56px 0 40px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.foot img{width:190px}
+.foot nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px}
+.foot nav a{text-decoration:none}
+.foot nav a:hover{color:var(--blanco)}
+.copy{margin-top:34px;padding-top:22px;border-top:1px solid rgba(220,239,236,.12);font-size:13.5px}
+
+/* botón flotante */
+.fab{position:fixed;z-index:60;right:18px;bottom:18px;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--agua);color:var(--blanco);font:700 15.5px/1 var(--fb);text-decoration:none;box-shadow:0 18px 36px -16px rgba(20,33,31,.7);transform:translateY(130%);transition:transform .45s var(--ease)}
+.fab.on{transform:none}
+.fab:active{transform:scale(.97)}
+.fab svg{width:22px;height:22px}
+
+/* entradas */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+.in .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.status i,.hint i{animation:none}.track svg.line path{transition:none;stroke-dashoffset:0}.eq figure{transition:none}.eq:not(.in) figure{clip-path:inset(0 round var(--r))}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+</svg>
+
+<header>
+<nav class="nav" aria-label="Principal">
+  <a class="brand" href="#inicio" aria-label="ODI Odontología Integral, inicio"><span class="mark" aria-hidden="true"></span><span><b>ODI</b><small>Odontología integral</small></span></a>
+  <ul>
+    <li><a href="#urgencias">Urgencias</a></li>
+    <li><a href="#cirugia">Muelas del juicio</a></li>
+    <li><a href="#tratamientos">Tratamientos</a></li>
+    <li><a href="#opiniones">Opiniones</a></li>
+    <li><a href="#ubicacion">Ubicación</a></li>
+  </ul>
+  <a class="btn btn-tinta" href="tel:+526181705082"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Llamar</a>
+</nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio" aria-label="Portada">
+    <div class="hero-stage">
+      <div class="h-left">
+        <span class="status" role="status"><i></i>Abierto las 24 horas</span>
+        <h1>Muelas del juicio, <em>cirugía</em> y urgencias dentales</h1>
+      </div>
+
+      <div class="jaw-box" role="img" aria-label="Dibujo de una encía con dos muelas y una muela del juicio que sube y sale al bajar la página">
+        <svg id="jaw" viewBox="0 0 600 520" aria-hidden="true">
+          <g class="fill">
+            <path class="bone" d="M30 262 C30 250 40 240 60 240 L540 240 C560 240 570 250 570 262 L570 440 C570 478 540 500 500 500 L100 500 C60 500 30 478 30 440 Z"/>
+          </g>
+          <g class="hatch">
+            <path d="M70 330 q30 -10 60 0 M90 410 q40 -12 80 0 M250 450 q40 -10 80 0 M330 380 q30 -8 60 0 M480 450 q30 -10 60 0 M60 460 q20 -6 40 0"/>
+          </g>
+          <circle id="socket" cx="452" cy="370" r="46" style="opacity:0"/>
+          <g id="m1" transform="translate(150 286)">
+            <path class="tooth fill" d="M-48 -60C-52 -100 -30 -112 -14 -100C-6 -94 6 -94 14 -100C30 -112 52 -100 48 -60C46 -30 40 -10 36 10C32 40 30 90 20 112C12 124 4 100 2 60C0 40 -2 40 -2 60C-4 100 -12 124 -20 112C-30 90 -32 40 -36 10C-40 -10 -46 -30 -48 -60Z"/>
+            <path class="ln" data-s="0" data-d=".17" pathLength="1" d="M-48 -60C-52 -100 -30 -112 -14 -100C-6 -94 6 -94 14 -100C30 -112 52 -100 48 -60C46 -30 40 -10 36 10C32 40 30 90 20 112C12 124 4 100 2 60C0 40 -2 40 -2 60C-4 100 -12 124 -20 112C-30 90 -32 40 -36 10C-40 -10 -46 -30 -48 -60Z"/>
+          </g>
+          <g id="m2" transform="translate(278 286)">
+            <path class="tooth fill" d="M-48 -60C-52 -100 -30 -112 -14 -100C-6 -94 6 -94 14 -100C30 -112 52 -100 48 -60C46 -30 40 -10 36 10C32 40 30 90 20 112C12 124 4 100 2 60C0 40 -2 40 -2 60C-4 100 -12 124 -20 112C-30 90 -32 40 -36 10C-40 -10 -46 -30 -48 -60Z"/>
+            <path class="ln" data-s="0" data-d=".17" pathLength="1" d="M-48 -60C-52 -100 -30 -112 -14 -100C-6 -94 6 -94 14 -100C30 -112 52 -100 48 -60C46 -30 40 -10 36 10C32 40 30 90 20 112C12 124 4 100 2 60C0 40 -2 40 -2 60C-4 100 -12 124 -20 112C-30 90 -32 40 -36 10C-40 -10 -46 -30 -48 -60Z"/>
+          </g>
+          <g id="wis" transform="translate(452 380) rotate(38)">
+            <path class="tooth fill" d="M-44 -56C-48 -94 -28 -104 -13 -93C-5 -88 5 -88 13 -93C28 -104 48 -94 44 -56C42 -28 37 -8 33 10C30 36 26 78 17 98C10 108 4 88 2 54C0 38 -2 38 -2 54C-4 88 -10 108 -17 98C-26 78 -30 36 -33 10C-37 -8 -42 -28 -44 -56Z"/>
+            <path class="ln" data-s="0" data-d=".17" pathLength="1" d="M-44 -56C-48 -94 -28 -104 -13 -93C-5 -88 5 -88 13 -93C28 -104 48 -94 44 -56C42 -28 37 -8 33 10C30 36 26 78 17 98C10 108 4 88 2 54C0 38 -2 38 -2 54C-4 88 -10 108 -17 98C-26 78 -30 36 -33 10C-37 -8 -42 -28 -44 -56Z"/>
+          </g>
+          <g class="fill">
+            <path class="gum" d="M30 262 C30 250 40 236 60 236 C86 236 96 250 102 262 C110 250 120 244 150 244 C180 244 190 250 198 262 C206 250 216 244 230 244 C260 244 270 250 326 262 C360 250 380 244 420 244 C470 244 520 236 540 236 C560 236 570 250 570 262 L570 286 C520 280 470 284 420 282 C380 280 360 284 326 286 C290 282 260 280 230 282 C200 284 180 280 150 282 C120 284 90 280 30 286 Z"/>
+          </g>
+          <path class="ln" data-s="0" data-d=".17" pathLength="1" d="M30 262 C30 250 40 236 60 236 C86 236 96 250 102 262 C110 250 120 244 150 244 C180 244 190 250 198 262 C206 250 216 244 230 244 C260 244 270 250 326 262 C360 250 380 244 420 244 C470 244 520 236 540 236 C560 236 570 250 570 262"/>
+          <path class="ln" data-s="0" data-d=".17" pathLength="1" d="M30 262 L30 440 C30 478 60 500 100 500 L500 500 C540 500 570 478 570 440 L570 262"/>
+          <g id="ok" transform="translate(520 120)" style="opacity:0">
+            <circle r="30"/>
+            <path pathLength="1" d="M-12 1 L-3 10 L13 -8"/>
+          </g>
+        </svg>
+        <div class="chip c1" data-s=".55"><i><svg aria-hidden="true"><use href="#star"/></svg></i><span>5.0 en Google<small>31 opiniones</small></span></div>
+        <div class="chip c2" data-s=".8"><i><svg aria-hidden="true"><use href="#clock"/></svg></i><span>Urgencias<small>abierto las 24 horas</small></span></div>
+      </div>
+
+      <div class="h-right">
+        <p class="lead">Odontología integral en Las Fuentes, Durango. Si te duele, llámanos.</p>
+        <div class="ctas">
+          <a class="btn btn-tinta" href="tel:+526181705082"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Llamar al 618 170 5082</a>
+        </div>
+        <div class="proof"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><span><b>5.0 en Google</b> · 31 opiniones</span></div>
+      </div>
+      <div class="hint" id="hint" aria-hidden="true">Baja<i></i></div>
+    </div>
+  </section>
+
+  <section class="sec urg" id="urgencias">
+    <div class="wrap urg-grid">
+      <div>
+        <h2 class="rv">¿Te duele <em>ahora?</em></h2>
+        <p class="lead rv" style="--i:1">Llámanos y dinos qué pasa. Estas son algunas de las molestias que atienden en ODI:</p>
+        <ul class="cases">
+          <li class="rv" style="--i:2">Dolor de muelas</li>
+          <li class="rv" style="--i:3">Muela del juicio <span>que duele o no termina de salir</span></li>
+          <li class="rv" style="--i:4">Infección dental</li>
+          <li class="rv" style="--i:5">Diente roto <span>o fracturado</span></li>
+          <li class="rv" style="--i:6">Golpe en un diente</li>
+          <li class="rv" style="--i:7">Dolor después de una extracción <span>alveolitis</span></li>
+        </ul>
+      </div>
+      <aside class="urg-card rv" style="--i:2">
+        <p class="big">Abierto las 24 horas, todos los días.</p>
+        <p>Así aparece su horario en Google. Antes de ir, llama para avisar que vas.</p>
+        <a class="btn btn-menta" href="tel:+526181705082"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Llamar al 618 170 5082</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" id="cirugia">
+    <div class="wrap">
+      <div class="cir-head">
+        <h2 class="rv">Muelas del juicio y <em>extracciones</em></h2>
+        <p class="lead rv" style="--i:1">Lo que más repiten sus pacientes es que se sintieron acompañados en todo el proceso. Así lo cuentan en Google.</p>
+      </div>
+      <div class="track">
+        <svg class="line" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 2 H98"/></svg>
+        <div class="step rv" style="--i:1">
+          <b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></b>
+          <h3>Antes</h3>
+          <p class="muted">Te explican el tratamiento con calma y con detalle.</p>
+          <blockquote>“Tuvo muchísima paciencia conmigo. Me explicó el tratamiento detalladamente.”<cite>Erika González, en Google</cite></blockquote>
+        </div>
+        <div class="step rv" style="--i:2">
+          <b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></b>
+          <h3>Durante</h3>
+          <p class="muted">El doctor te va diciendo lo que hace, paso por paso.</p>
+          <blockquote>“Durante la cirugía el doctor fue súper atento e iba explicándome paso por paso.”<cite>Erika González, en Google</cite></blockquote>
+        </div>
+        <div class="step rv" style="--i:3">
+          <b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></b>
+          <h3>Después</h3>
+          <p class="muted">Te siguen acompañando cuando ya terminó el procedimiento.</p>
+          <blockquote>“Me realizaron una extracción y conté con el mejor acompañamiento antes, durante y después.”<cite>Félix H. V., en Google</cite></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec trat" id="tratamientos">
+    <div class="wrap trat-grid">
+      <div class="side">
+        <h2 class="rv">También cuidan el resto de tu boca</h2>
+        <p class="lead rv" style="--i:1">Odontología integral para adultos. Para precios, pregunta por teléfono.</p>
+      </div>
+      <ul class="tlist">
+        <li class="rv"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><h3>Primera visita</h3><p>Una revisión para saber qué necesitas.</p></li>
+        <li class="rv"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 15l.8 2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><h3>Limpieza dental</h3><p>Profilaxis para quitar el sarro y mantener tus encías sanas.</p></li>
+        <li class="rv"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span><h3>Odontología restauradora</h3><p>Caries, dientes desgastados, rotos o fracturados.</p></li>
+        <li class="rv"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c3-6 6-6 9 0s6 6 9 0"/></svg></span><h3>Encías</h3><p>Gingivitis y periodontitis.</p></li>
+        <li class="rv"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 16h16"/><path d="M8 8v8M12 8v8M16 8v8"/></svg></span><h3>Bruxismo y mandíbula</h3><p>Si aprietas los dientes o te duele la articulación de la mandíbula.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="equipo">
+    <div class="wrap eq">
+      <figure><img src="assets/equipo.jpg" alt="El equipo de ODI Odontología Integral en su consultorio, con uniforme negro junto al sillón dental" width="1400" height="933" loading="lazy"></figure>
+      <div>
+        <h2 class="rv">Un equipo que te explica todo</h2>
+        <p class="lead rv" style="--i:1">Al frente está la Dra. Leslie Gamboa Guerrero, odontóloga con cédula profesional 12103220.</p>
+        <p class="quote rv" style="--i:2">“La honestidad y el buen trato al paciente es mi prioridad.”<cite>Dra. Leslie Gamboa, en su perfil de Doctoralia</cite></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec op" id="opiniones">
+    <div class="wrap op-grid">
+      <div>
+        <p class="score rv">5.0</p>
+        <div class="stars rv" style="--i:1" aria-label="5 de 5 estrellas"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></div>
+        <p class="lead rv" style="--i:2">Calificación en Google con 31 opiniones.</p>
+        <a class="gl rv" style="--i:3" href="https://www.google.com/maps/place/?q=place_id:ChIJdfc0Ram3m4YRfOvmiJB7THw" target="_blank" rel="noopener">Leer todas en Google</a>
+      </div>
+      <div class="quotes">
+        <div class="q wide rv"><p>“Su nivel de profesionalismo y trato humano es increíble.”</p><cite>Erika González · Google</cite></div>
+        <div class="q rv" style="--i:1"><p>“Una atención de primera: humana y muy profesional.”</p><cite>Félix H. V. · Google</cite></div>
+        <div class="q rv" style="--i:2"><p>“Brinda excelente confianza a sus pacientes.”</p><cite>Byanka Baeza · Google</cite></div>
+        <div class="q rv" style="--i:3"><p>“Excelente servicio, odontólogos súper preparados.”</p><cite>Opinión en Google</cite></div>
+        <div class="q rv" style="--i:4"><p>“Excelente atención, muy atentos y cuidadosos en sus procesos.”</p><cite>Opinión en Google</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="preguntas">
+    <div class="wrap">
+      <h2 class="center rv">Preguntas frecuentes</h2>
+      <div class="faq">
+        <details><summary>¿De verdad abren las 24 horas?<i><svg aria-hidden="true"><use href="#plus"/></svg></i></summary><p>Así aparece su horario en Google, todos los días. Para una urgencia, escribe o llama antes de ir para avisar que vas.</p></details>
+        <details><summary>¿Cuánto cuesta sacar una muela del juicio?<i><svg aria-hidden="true"><use href="#plus"/></svg></i></summary><p>Depende de cada caso. Llama, cuéntales qué tienes y pregunta el precio.</p></details>
+        <details><summary>¿Aceptan seguro dental?<i><svg aria-hidden="true"><use href="#plus"/></svg></i></summary><p>En su perfil de Doctoralia indican que atienden pacientes particulares y no trabajan con aseguradoras.</p></details>
+        <details><summary>¿Dónde están?<i><svg aria-hidden="true"><use href="#plus"/></svg></i></summary><p>En Fuente de Cantos 303, colonia Las Fuentes, Durango. Abajo está el mapa.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ct" id="contacto">
+    <div class="wrap ct-grid">
+      <div>
+        <h2 class="rv">Cuéntanos qué <em>te pasa</em></h2>
+        <p class="lead rv" style="--i:1">Llama y diles qué sientes y desde cuándo.</p>
+      </div>
+      <div class="callcard rv" style="--i:1">
+        <p class="cc-k">Teléfono de la clínica</p>
+        <p class="cc-num">618 170 5082</p>
+        <p class="cc-t">Abierto las 24 horas, todos los días, según su ficha de Google.</p>
+        <a class="btn" href="tel:+526181705082"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Llamar ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ubicacion">
+    <div class="wrap ub">
+      <div>
+        <h2 class="rv">Fuente de Cantos 303</h2>
+        <p class="addr rv" style="--i:1">Las Fuentes, 34220 Durango, Dgo.</p>
+        <div class="facts rv" style="--i:2">
+          <div><span>Horario</span><b>Abierto las 24 horas</b></div>
+          <div><span>Teléfono</span><b><a href="tel:+526181705082">618 170 5082</a></b></div>
+          <div><span>Plus Code</span><b>29WM+84 Durango</b></div>
+        </div>
+        <div class="ctas rv" style="--i:3">
+          <a class="btn btn-tinta" href="https://www.google.com/maps/dir/?api=1&destination=ODI+Odontolog%C3%ADa+Cl%C3%ADnica+Dental+Dgo&destination_place_id=ChIJdfc0Ram3m4YRfOvmiJB7THw" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+        </div>
+      </div>
+      <div class="ub-media">
+        <img class="rv" src="assets/fachada.jpg" alt="Fachada blanca del edificio de ODI Odontología Integral, con barandal y entrada lateral" width="1100" height="825" loading="lazy">
+        <div class="map rv" style="--i:1"><iframe title="Mapa de ODI Odontología Integral" src="https://maps.google.com/maps?q=24.0458723,-104.6171927&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="assets/logo-blanco.png" alt="ODI Odontología Integral Clínica" width="690" height="330" loading="lazy">
+      <nav aria-label="Pie de página">
+        <a href="#urgencias">Urgencias</a><a href="#cirugia">Muelas del juicio</a><a href="#tratamientos">Tratamientos</a><a href="#contacto">Contacto</a>
+        <a href="https://www.google.com/maps/place/?q=place_id:ChIJdfc0Ram3m4YRfOvmiJB7THw" target="_blank" rel="noopener">Google Maps</a>
+      </nav>
+    </div>
+    <p class="copy">ODI Odontología Integral · Fuente de Cantos 303, Las Fuentes, Durango · 618 170 5082</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+526181705082"><svg aria-hidden="true"><use href="#phone"/></svg>Llamar</a>
+
+<script>
+(() => {
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const ease = t => 1 - Math.pow(1 - t, 3);
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+/* ---------- la muela del juicio ---------- */
+const lines = $$('#jaw .ln').map(el => ({ el, s: +el.dataset.s, d: +el.dataset.d }));
+const chips = $$('.chip').map(el => ({ el, s: +el.dataset.s }));
+const jaw = $('#jaw'), wis = $('#wis'), sock = $('#socket'), ok = $('#ok'), okPath = $('#ok path'), hero = $('.hero'), hint = $('#hint');
+let lastDraw = -1;
+function draw(p) {
+  if (Math.abs(p - lastDraw) < .0015) return; lastDraw = p;
+  lines.forEach(l => { const v = 1 - clamp((p - l.s) / l.d, 0, 1); if (l.v !== v) { l.v = v; l.el.style.strokeDashoffset = v; } });
+  jaw.style.setProperty('--fill', clamp((p - .16) / .14, 0, 1).toFixed(3));
+  const k = ease(clamp((p - .38) / .36, 0, 1));
+  const x = 452, y = 380 - 250 * k, r = 38 * (1 - k);
+  wis.setAttribute('transform', 'translate(' + x + ' ' + y.toFixed(2) + ') rotate(' + r.toFixed(2) + ')');
+  const so = clamp((p - .44) / .12, 0, 1) * (1 - clamp((p - .8) / .16, 0, 1) * .55);
+  sock.style.opacity = so.toFixed(3);
+  sock.style.transform = 'scale(' + (1 - clamp((p - .8) / .16, 0, 1) * .45).toFixed(3) + ')';
+  const o = clamp((p - .78) / .12, 0, 1);
+  ok.style.opacity = o.toFixed(3);
+  okPath.style.strokeDashoffset = (1 - clamp((p - .84) / .12, 0, 1)).toFixed(3);
+  chips.forEach(c => { const on = p >= c.s; if (c.on !== on) { c.on = on; c.el.classList.toggle('on', on); } });
+  hint.style.opacity = p > .22 ? 0 : 1;
+}
+function heroProgress() { const r = hero.getBoundingClientRect(), span = r.height - innerHeight; return span > 0 ? clamp(-r.top / span, 0, 1) : 0; }
+let target = 0, shown = 0, rafId = null, lastTick = 0, onScreen = true;
+function tick(t) {
+  const dt = Math.min(100, t - (lastTick || t)); lastTick = t;
+  shown += (target - shown) * (1 - Math.pow(1 - .12, dt / 16.667));
+  if (Math.abs(target - shown) < .0005) { shown = target; rafId = null; lastTick = 0; } else rafId = requestAnimationFrame(tick);
+  draw(shown);
+}
+function onScroll() { target = .18 + .82 * heroProgress(); if (rafId === null && onScreen) rafId = requestAnimationFrame(tick); }
+new IntersectionObserver(es => { onScreen = es[0].isIntersecting; if (onScreen && scrubOn) onScroll(); }).observe(hero);
+const GATES = ['(max-width: 720px)','(orientation: portrait) and (max-width: 1024px)','(orientation: portrait) and (pointer: coarse)','(orientation: landscape) and (pointer: coarse) and (max-height: 560px)','(prefers-reduced-motion: reduce)'];
+const MQLS = GATES.map(q => matchMedia(q));
+let scrubOn = null;
+function applyHeroMode() {
+  const stat = MQLS.some(m => m.matches);
+  if (scrubOn !== null && stat === !scrubOn) return;
+  if (stat) { scrubOn = false; removeEventListener('scroll', onScroll); if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; } lastDraw = -1; draw(1); }
+  else { scrubOn = true; addEventListener('scroll', onScroll, { passive: true }); target = .18 + .82 * heroProgress(); shown = 0; if (rafId === null) rafId = requestAnimationFrame(tick); lastDraw = -1; draw(shown); }
+}
+MQLS.forEach(m => m.addEventListener('change', applyHeroMode));
+
+/* ---------- navegación y botón flotante ---------- */
+const nav = $('.nav'), fab = $('#fab'), contacto = $('#contacto');
+let navSolid = null, fabOn = null;
+function onPageScroll() {
+  const y = scrollY, solid = y > 40;
+  if (solid !== navSolid) { navSolid = solid; nav.classList.toggle('solid', solid); }
+  const r = contacto.getBoundingClientRect();
+  const show = y > innerHeight * .8 && !(r.top < innerHeight && r.bottom > 0);
+  if (show !== fabOn) { fabOn = show; fab.classList.toggle('on', show); }
+}
+addEventListener('scroll', onPageScroll, { passive: true });
+
+/* ---------- entradas ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; e.target.classList.add('in'); io.unobserve(e.target);
+}), { threshold: .08, rootMargin: '0px 0px -6% 0px' });
+$$('main > section:not(.hero), .eq, .track').forEach(s => io.observe(s));
+
+RM.addEventListener('change', applyHeroMode);
+applyHeroMode(); onPageScroll();
+})();
+</script>
+</body>
+</html>
